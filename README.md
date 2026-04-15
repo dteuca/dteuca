@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Daniel 👋
 
-<!--
-**dteuca/dteuca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Future Full Stack Developer
+📍 Based in Germany
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm currently learning web development step by step through structured courses and self-practice.
+My goal is to build real-world projects and become job-ready.
+
+---
+
+## 📚 Currently Learning
+
+* Git & GitHub
+* HTML & CSS
+* JavaScript
+* Front-End Development (Meta)
+
+---
+
+## 🎯 Goals
+
+* Become a professional developer
+* Work remotely or in Germany
+* Build a strong portfolio
+
+---
+
+## 🌍 Languages
+
+* Spanish 🇪🇸
+* German 🇩🇪
+* English 🇬🇧
+* Romanian 🇷🇴
+
+---
+
+## ⚡ What I'm doing right now
+- Developing my skills in web development
+- Building a strong foundation
+- Working towards my first developer job
+
+---
+
+## 📫 Future Contact
+
+(Coming soon: LinkedIn & Portfolio)
